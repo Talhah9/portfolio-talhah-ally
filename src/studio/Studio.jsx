@@ -76,8 +76,8 @@ function Abonnement() {
         </ul>
       </div>
       <div className="abo__prix">
-        <p className="prix">149 €<small>par mois, TTC. Engagement d’un an.</small></p>
-        <a className="bouton" href={mail('Abonnement vidéo, 149 € par mois pendant un an')}>Demander l’abonnement</a>
+        <p className="prix">199 €<small>par mois, TTC. Engagement d’un an.</small></p>
+        <a className="bouton" href={mail('Abonnement vidéo, 199 € par mois pendant un an')}>Demander l’abonnement</a>
       </div>
     </div>
   )

@@ -49,7 +49,7 @@ export const etapes = [
 export const questions = [
   ['Utilisez-vous l’intelligence artificielle ?', 'Oui, comme un outil. Elle m’aide à monter plus vite et à créer la voix off. Les images, elles, sont réelles : les vôtres, ou des images libres de droits. C’est ce qui me permet de proposer ces prix. Si vous préférez votre propre voix, c’est possible.'],
   ['Faut-il un tournage ?', 'Non. Vos photos, vos vidéos de téléphone et votre site suffisent souvent. S’il manque des images, je vous dis lesquelles prendre et comment.'],
-  ['Comment marche l’abonnement ?', 'Chaque mois, on choisit un produit ou un sujet, et vous recevez une vidéo d’une minute au maximum. Il coûte 149 € par mois, TTC, avec un engagement d’un an : douze vidéos au total.'],
+  ['Comment marche l’abonnement ?', 'Chaque mois, on choisit un produit ou un sujet, et vous recevez une vidéo d’une minute au maximum. Il coûte 199 € par mois, TTC, avec un engagement d’un an : douze vidéos au total.'],
   ['Pouvez-vous publier la vidéo sur Nout Péi ?', 'C’est possible si le sujet parle de La Réunion et intéresse notre public. La vidéo porte alors la mention « collaboration commerciale ».'],
   ['À qui appartiennent les vidéos ?', 'Vous pouvez les utiliser librement sur vos réseaux, votre site et vos écrans. Les images et les musiques sont choisies pour un usage commercial.'],
 ]
