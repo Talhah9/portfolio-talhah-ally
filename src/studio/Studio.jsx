@@ -77,6 +77,7 @@ function Abonnement() {
       </div>
       <div className="abo__prix">
         <p className="prix">199 €<small>par mois, TTC. Engagement d’un an.</small></p>
+        <p className="annee"><b>1 999 € payés en une fois.</b> Vous économisez 389 €, soit presque deux mois offerts.</p>
         <a className="bouton" href={mail('Abonnement vidéo, 199 € par mois pendant un an')}>Demander l’abonnement</a>
       </div>
     </div>
@@ -103,7 +104,7 @@ export default function Studio() {
         <section className="boite tete-page">
           <div>
             <h1 aria-label={MOTS.join(' ')}>{MOTS.map((m, i) => <span key={m} aria-hidden="true" style={{ '--i': i }}>{m} </span>)}</h1>
-            <p className="chapo">J’écris, je monte et je sonorise des vidéos courtes pour les marques, les commerces et les lieux. Sans tournage, à prix fixe, avec une seule personne du début à la fin.</p>
+            <p className="chapo">J’écris, je monte et je sonorise des vidéos courtes pour les marques, les commerces et les lieux. Sans tournage, à prix fixe, partout en France.</p>
             <p className="actions">
               <a className="bouton" href="#prix">Voir les prix</a>
               <a className="lien" href="#realisations">Voir mes vidéos</a>
@@ -114,7 +115,7 @@ export default function Studio() {
 
         <section id="realisations" className="boite bloc">
           <h2>Mes vidéos</h2>
-          <p className="intro">Je les fais chaque jour pour Nout Péi, le média que j’ai créé sur La Réunion. Plus de 10 millions de vues en un mois, et près de 55 000 abonnés.</p>
+          <p className="intro">La plupart viennent de Nout Péi, le média que j’ai créé et que je fais grandir avec ces vidéos. Plus de 10 millions de vues en un mois, et près de 55 000 abonnés.</p>
           <div className="courts">{courts.map((v) => <Carte key={v.img} v={v} haute />)}</div>
           <div className="films">{films.map((v) => <Carte key={v.img} v={v} />)}</div>
           <p className="note">Vues de chaque vidéo relevées sur YouTube le 14 décembre 2026. Les 10 millions de vues : Facebook, Instagram et TikTok, du 8 novembre au 7 décembre 2026.</p>
@@ -149,7 +150,7 @@ export default function Studio() {
           <img src="/uploads/portrait.webp" alt="Portrait de Talhah Ally" loading="lazy" />
           <div>
             <h2>Qui je suis</h2>
-            <p>Je suis Talhah, Réunionnais. J’ai créé Nout Péi, une appli et un média qui racontent mon île. Pour la faire connaître, j’ai appris à fabriquer des vidéos courtes qui expliquent vite et bien. Je fais maintenant la même chose pour vous.</p>
+            <p>Je suis Talhah, créateur de vidéos et d’applications. J’ai lancé Nout Péi, une appli et un média sur La Réunion, où j’ai grandi. Pour les faire connaître, j’ai appris à fabriquer des vidéos courtes qui expliquent vite et bien. Je fais maintenant la même chose pour les entreprises, à distance, partout en France.</p>
             <div className="liens">
               <div><h3>Mes vidéos</h3><a href={liens.youtube} {...ext}>YouTube</a><a href={liens.instagram} {...ext}>Instagram</a><a href={liens.tiktok} {...ext}>TikTok</a><a href={liens.facebook} {...ext}>Facebook</a></div>
               <div><h3>Nout Péi</h3><a href={liens.site} {...ext}>Le site</a><a href={liens.iphone} {...ext}>L’appli sur iPhone</a><a href={liens.android} {...ext}>L’appli sur Android</a></div>

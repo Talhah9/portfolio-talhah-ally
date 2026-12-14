@@ -84,6 +84,8 @@ a.carte:hover .carte__nom { text-decoration: underline; text-decoration-color: v
 .abo h3 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-stretch: 125%; font-weight: 800; margin-bottom: 10px; }
 .abo p { color: #d3dadb; } .abo ul { margin-bottom: 0; } .abo li { border-color: var(--trait); }
 .abo .prix { color: var(--jaune); margin: 20px 0 22px; }
+.abo .annee { margin: -4px 0 22px; padding-top: 16px; border-top: 1px solid var(--trait); }
+.annee b { color: var(--texte); }
 .prix small { display: block; font: 500 1rem/1.4 Archivo, sans-serif; letter-spacing: 0; color: var(--doux); margin-top: 6px; }
 .abo :focus-visible { outline-color: var(--jaune); }
 
