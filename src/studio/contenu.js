@@ -19,12 +19,12 @@ export const films = [
   { img: 'papangue', titre: 'Le papangue', genre: 'Documentaire, 20 min', vues: '9 100', href: yt('aBF4D9ws-r8') },
 ]
 export const courts = [
+  { img: 'trente', titre: 'Trente, un café, trente fruits', genre: 'Motion design 3D, marque inventée, 26 s', href: '/studio/trente.mp4' },
+  { img: 'histoire-cafe', titre: 'L’histoire du café', genre: 'Dessin animé, 1 min 10', href: '/studio/histoire-cafe.mp4' },
   { img: 'cafe-temoin', titre: 'Dans ton café, il y a trente fruits', genre: 'Exemple pour une marque inventée, 40 s', href: '/studio/cafe-temoin.mp4' },
   { img: 'annonce-appli', titre: 'Annonce d’une appli', genre: 'Promo, 27 s' },
   { img: '1810', titre: 'Pourquoi La Réunion est française et Maurice anglaise ?', genre: 'Histoire sur carte', vues: '13 400', href: yt('uB8TwlJn8Hs') },
-  { img: 'route-cyclones', titre: 'Pourquoi l’île est sur la route des cyclones', genre: 'Explication animée', vues: '13 100', href: yt('JIJ-pv0LO_0') },
   { img: 'bertrand', titre: 'Et si le cyclone Bertrand passait sur l’île ?', genre: 'Actualité', vues: '9 900', href: yt('oqWR6Wu3xxM') },
-  { img: 'promo-appli', titre: 'Présentation d’un service', genre: 'Promo, 34 s' },
 ]
 
 // Le déroulé d'une vidéo d'une minute (sert d'illustration dans l'en-tête).
