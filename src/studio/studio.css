@@ -86,9 +86,6 @@ a.carte:hover .carte__nom { text-decoration: underline; text-decoration-color: v
 .abo .prix { color: var(--jaune); margin: 20px 0 22px; }
 .prix small { display: block; font: 500 1rem/1.4 Archivo, sans-serif; letter-spacing: 0; color: var(--doux); margin-top: 6px; }
 .abo :focus-visible { outline-color: var(--jaune); }
-.choix { display: flex; background: #24353c; border-radius: 6px; padding: 4px; }
-.choix button { flex: 1; min-height: 46px; border: 0; border-radius: 4px; background: none; color: #d3dadb; font: 650 1rem/1.2 Archivo, sans-serif; cursor: pointer; padding: 6px 10px; }
-.choix button[aria-checked='true'] { background: var(--papier); color: var(--encre); }
 
 .etapes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
 .etapes li { border-top: 3px solid var(--jaune); padding-top: 18px; }

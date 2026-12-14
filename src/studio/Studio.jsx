@@ -64,7 +64,6 @@ function Carte({ v, haute }) {
 }
 
 function Abonnement() {
-  const [engage, setEngage] = useState(true)
   return (
     <div className="abo">
       <div>
@@ -77,12 +76,8 @@ function Abonnement() {
         </ul>
       </div>
       <div className="abo__prix">
-        <div className="choix" role="radiogroup" aria-label="Type d’abonnement">
-          <button type="button" role="radio" aria-checked={engage} onClick={() => setEngage(true)}>Engagement 6 mois</button>
-          <button type="button" role="radio" aria-checked={!engage} onClick={() => setEngage(false)}>Sans engagement</button>
-        </div>
-        <p className="prix" aria-live="polite">{engage ? '149 €' : '199 €'}<small>par mois, TTC</small></p>
-        <a className="bouton" href={mail(`Abonnement vidéo, ${engage ? '149 € avec engagement' : '199 € sans engagement'}`)}>Demander l’abonnement</a>
+        <p className="prix">149 €<small>par mois, TTC. Engagement d’un an.</small></p>
+        <a className="bouton" href={mail('Abonnement vidéo, 149 € par mois pendant un an')}>Demander l’abonnement</a>
       </div>
     </div>
   )
