@@ -21,7 +21,7 @@ export const featured = [
     name: 'Nout Péi',
     kind: 'Application mobile iOS & Android',
     year: '2026',
-    status: 'Bientôt sur l’App Store',
+    status: 'Sur iPhone et Android',
     tagline: 'Explorer La Réunion comme jamais.',
     pitch:
       'Une application immersive pour découvrir l’île : paysages, cirques, volcan, histoire, culture créole. Avec un quiz pour jouer et un scanner IA qui reconnaît ce que tu photographies.',

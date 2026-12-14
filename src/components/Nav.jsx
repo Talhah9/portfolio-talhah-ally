@@ -66,6 +66,7 @@ export default function Nav() {
               </a>
             ))}
           </div>
+          <a className="nav__studio" href="/">Studio vidéo</a>
           <a className="btn btn--primary" href="#contact">
             Me contacter <ArrowDown size={16} aria-hidden="true" />
           </a>
