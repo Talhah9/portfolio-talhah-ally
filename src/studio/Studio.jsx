@@ -33,7 +33,12 @@ function Table() {
     <div className="table">
       <div className="table__haut">
         <div className="ecran">
-          {deroule.map((x) => <img key={x.nom} src={`/studio/${x.img}.webp`} alt="" className={x === c ? 'est-la' : ''} />)}
+          {deroule.map((x) => (
+            <div key={x.nom} className={`ecran__plan ${x.vertical ? 'vertical' : ''} ${x === c ? 'est-la' : ''}`}>
+              {x.vertical && <img src={`/studio/${x.img}.webp`} alt="" className="ecran__fond" />}
+              <img src={`/studio/${x.img}.webp`} alt="" />
+            </div>
+          ))}
         </div>
         <p className="table__texte"><b>{c.nom}</b>{c.texte}</p>
       </div>

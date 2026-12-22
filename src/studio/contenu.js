@@ -29,9 +29,9 @@ export const courts = [
 
 // Le déroulé d'une vidéo d'une minute (sert d'illustration dans l'en-tête).
 export const deroule = [
-  { de: 0, a: 4, nom: 'L’accroche', texte: 'La phrase qui arrête le pouce.', img: 'bertrand' },
+  { de: 0, a: 4, nom: 'L’accroche', texte: 'La phrase qui arrête le pouce.', img: 'bertrand', vertical: true },
   { de: 4, a: 18, nom: 'L’histoire', texte: 'Le besoin, le lieu, la personne.', img: 'cyclones' },
-  { de: 18, a: 46, nom: 'Votre produit', texte: 'Ce qu’il fait, montré en images.', img: 'annonce-appli' },
+  { de: 18, a: 46, nom: 'Votre produit', texte: 'Ce qu’il fait, montré en images.', img: 'annonce-appli', vertical: true },
   { de: 46, a: 60, nom: 'La suite', texte: 'Où aller, quoi faire.', img: 'naissance-ile' },
 ]
 

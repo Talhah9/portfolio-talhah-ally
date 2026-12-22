@@ -42,8 +42,11 @@ h1 span { animation: dit 2.6s calc(var(--i) * .34s + .3s) both; }
 
 .table { background: var(--table); border: 1px solid var(--trait); border-radius: 10px; padding: clamp(14px, 2vw, 22px); }
 .ecran { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 6px; background: #000; }
-.ecran img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; opacity: 0; }
-.ecran img.est-la { opacity: 1; }
+.ecran__plan { position: absolute; inset: 0; opacity: 0; }
+.ecran__plan.est-la { opacity: 1; }
+.ecran__plan img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.ecran__plan.vertical img { object-fit: contain; object-position: 50% 50%; }
+.ecran__plan.vertical .ecran__fond { object-fit: cover; filter: blur(18px) brightness(.55); transform: scale(1.15); }
 .table__texte { margin: 14px 0 16px; min-height: 3.1em; color: var(--doux); }
 .table__texte b { display: block; color: var(--jaune); font-weight: 750; }
 .piste { position: relative; display: flex; gap: 3px; height: 52px; }
@@ -127,6 +130,9 @@ details p { padding: 0 0 24px; max-width: 68ch; color: #d3dadb; }
   .films, .etapes, .moi { grid-template-columns: 1fr; }
   .moi > img { max-width: 240px; }
   .liens { grid-template-columns: 1fr 1fr; }
-  .plan { padding: 0 7px; font-size: .75rem; }
+  .piste { height: 26px; }
+  .plan { padding: 0; }
+  .plan span { display: none; }
+  .tete { top: -6px; bottom: -6px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { animation: none !important; transition: none !important; } }
